@@ -6,3 +6,5 @@ Welcome to the JshBot wiki!
 Contact info:
 
 minsoo@discrank.com
+
+jsh@discrank.com
