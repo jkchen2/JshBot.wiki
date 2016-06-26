@@ -86,6 +86,6 @@ This is to prevent conflict with other bots.
 
 # Errors
 
-## Discrank cannot join a voice channel/giving an error when using a sound tag.
+### Discrank cannot join a voice channel/giving an error when using a sound tag.
 
 **Solution:** Type in `!leave` and then try the command again.
