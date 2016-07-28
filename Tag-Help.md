@@ -38,4 +38,4 @@
 
 **Other information:**
 
-The [options] for creating tags are (private) (sound) (nsfw). The [edit options] for editing tags is (add <"entry>") (remove <"entry">) (volume <percent>) (private) (nsfw).
+The `[options]` for creating tags are `(private) (sound) (nsfw)`. The `[edit options]` for editing tags is `(add <"entry>") (remove <"entry">) (volume <percent>) (private) (nsfw)`.
