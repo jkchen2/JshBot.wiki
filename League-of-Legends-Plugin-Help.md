@@ -11,36 +11,36 @@ http://puu.sh/pCjNH/f83d18f38f.png
 
 **Usage:**
 
-!lol summoner <summoner name>
+`!lol summoner <summoner name>`
 
-!lol match <summoner name>
+`!lol match <summoner name>`
 
-!lol mastery (champion <"champion name">) <summoner name>
+`!lol mastery (champion <"champion name">) <summoner name>`
 
-!lol chests <summoner name>
+`!lol chests <summoner name>`
 
-!lol challenge <"summoner 1"> <"summoner 2"> <"champion 1"> <"champion 2">
+`!lol challenge <"summoner 1"> <"summoner 2"> <"champion 1"> <"champion 2">`
 
-!lol setregion (region)
+`!lol setregion (region)`
 
-!lol region
+`!lol region`
 
 
 **Shortcuts:**
 
-!summoner <summoner name>    →    !lol summoner <summoner name>
+`!summoner <summoner name>    →    !lol summoner <summoner name>`
 
-!match <summoner name>    →    !lol match <summoner name>
+`!match <summoner name>    →    !lol match <summoner name>`
 
-!mastery <summoner name>    →    !lol mastery <summoner name>
+`!mastery <summoner name>    →    !lol mastery <summoner name>`
 
-!challenge <"summoner 1"> <"summoner 2"> <"champion 1"> <"champion 2">    →    !lol challenge <"summoner 1"> <"summoner 2"> <"champion 1"> <"champion 2">
+`!challenge <"summoner 1"> <"summoner 2"> <"champion 1"> <"champion 2">    →    !lol challenge <"summoner 1"> <"summoner 2"> <"champion 1"> <"champion 2">`
 
-!blitz <arguments>    →    !lol <arguments>
+`!blitz <arguments>    →    !lol <arguments>`
 
 
 **Other information:**
 
 You can specify the region for a summoner by adding :<region> after the name. For example, try
 
-!lol summoner hide on bush:kr
+`!lol summoner hide on bush:kr`
