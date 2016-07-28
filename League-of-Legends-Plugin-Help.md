@@ -34,9 +34,7 @@ http://puu.sh/pCjNH/f83d18f38f.png
 
 !mastery <summoner name>    →    !lol mastery <summoner name>
 
-!challenge <"summoner 1"> <"summoner 2"> <"champion 1"> <"champion 2">    →    !lol challenge <"summoner 1"> <"summoner 2"> <"champion 1"> <"champion 2">
-
-!blitz <arguments>    →    !lol <arguments>
+!challenge <"summoner 1"> <"summoner 2"> <"champion 1"> <"champion 2">
 
 
 **Other information:**
