@@ -4,6 +4,7 @@ Welcome to the JshBot wiki!
 
 [League of Legends Plugin Help](https://github.com/jkchen2/JshBot/wiki/League-of-Legends-Plugin-Help)
 
+[Tag Help](https://github.com/jkchen2/JshBot/wiki/Tag-Help)
 
 Contact info:
 
