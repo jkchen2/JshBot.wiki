@@ -25,6 +25,7 @@ http://puu.sh/pCjNH/f83d18f38f.png
 
 `!lol region`
 
+`!lol ranked match history <summoner name>`
 
 **Shortcuts:**
 
