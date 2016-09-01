@@ -27,6 +27,10 @@ http://puu.sh/pCjNH/f83d18f38f.png
 
 `!lol ranked match history <summoner name>`
 
+`!lol ranked match prev <number> <summoner name>`
+
+`!lol ranked match <summoner name>`
+
 **Shortcuts:**
 
 `!summoner <summoner name>    →    !lol summoner <summoner name>`
