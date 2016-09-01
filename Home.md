@@ -6,6 +6,8 @@ Welcome to the JshBot wiki!
 
 [Tag Help](https://github.com/jkchen2/JshBot/wiki/Tag-Help)
 
+[UIUC CRN](https://github.com/jkchen2/JshBot/wiki/CRN-Help-(UIUC-Students-Only))
+
 Contact info:
 
 minsoo@discrank.com
