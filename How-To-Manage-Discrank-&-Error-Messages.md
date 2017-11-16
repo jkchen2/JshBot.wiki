@@ -25,11 +25,11 @@ First of all, if you're tired of the spam that you get from Discrank every time 
 to disable them, and then the same to re-enable them.
 
 
-To help with moderating the server, you can add your own moderators. Be vigilant about handing this power out as they have the power to do pretty much anything that they want without restriction. This also means that they will be able to bypass muted channels (Discrank will always listen to a user that is a moderator or higher).
+To help with moderating the server, you can add your own bot moderator role. Be vigilant about handing this power out as anybody with that role will have the power to do pretty much anything that they want without restriction with the bot. This also means that they will be able to bypass muted channels (Discrank will always listen to a user that is a moderator or higher).
 
-`!owner addmod <@user>`
+`!owner modrole <rolename>`
 
-`!owner removemod <@user>`
+Once the moderator role has been created and you run the command above, give the role to people you want as bot moderators.
 
 Additionally, if you have any comments/concerns/hate-mail, you can send us feedback with
 
@@ -76,13 +76,11 @@ This command essentially clears all invokers and will only respond to users if t
 
 This command allows you to create your own custom invoker. An invoker is what goes before the command (it is what recognizes it as a command). As an example, 
 
-`!mod invoker wowinvoker`
+`!mod invoker ++`
 
-Will allow you to call the bot with "wowinvoker"
+Will allow you to call the bot with "++". Discrank will then respond to commands like `++help` instead of `!help`
 
-`wowinvoker help` becomes the same as `!help`
-
-This is to prevent conflict with other bots.
+This is to prevent invocation conflicts with other bots.
 
 # Errors
 
